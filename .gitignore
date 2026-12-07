@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.wrangler/
+recordings/
+*.mp4
+*.webm
+*.log
+.DS_Store
