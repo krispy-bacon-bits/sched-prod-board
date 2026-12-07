@@ -14,6 +14,10 @@
       <p class="sub">sched-prod · tonight</p>
     </header>
     <main data-testid="board">
+      <div class="board-bar" aria-live="polite">
+        <span class="live-status" id="live-status">Live · list held steady</span>
+        <button type="button" data-testid="new-bar" class="new-bar" hidden></button>
+      </div>
       <div data-testid="loader" class="loader" role="status" aria-live="polite">
         Loading incidents…
       </div>
